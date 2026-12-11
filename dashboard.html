@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Inventory Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Inventory Management System</h1>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="products.html">Products</a>
+      <a href="stock.html">Stock</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Dashboard</h2>
+      <p id="welcome"></p>
+      <div class="cards">
+        <div class="card">
+          <span>Total products</span>
+          <strong id="totalProducts">0</strong>
+        </div>
+        <div class="card">
+          <span>Low-stock items</span>
+          <strong id="lowStock">0</strong>
+        </div>
+        <div class="card">
+          <span>Total stock value (ETB)</span>
+          <strong id="totalValue">0</strong>
+        </div>
+      </div>
+      <h3>Low-stock warnings</h3>
+      <ul id="lowStockList"></ul>
+    </section>
+  </main>
+  <footer>
+    <p>Internet Programming I - Group Project</p>
+  </footer>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
