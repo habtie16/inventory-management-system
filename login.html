@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Inventory Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Inventory Management System</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Login</h2>
+      <form id="loginForm" novalidate>
+        <div>
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" required minlength="3">
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required minlength="4">
+        </div>
+        <div>
+          <label for="role">Role</label>
+          <select id="role" name="role" required>
+            <option value="">Select role</option>
+            <option value="admin">Admin</option>
+            <option value="keeper">Store keeper</option>
+          </select>
+        </div>
+        <p id="loginError" role="alert"></p>
+        <button type="submit">Login</button>
+      </form>
+      <p>Demo accounts: admin / admin123 and keeper / keeper123</p>
+    </section>
+  </main>
+  <footer>
+    <p>Internet Programming I - Group Project</p>
+  </footer>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
