@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Inventory Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Inventory Management System</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Contact / Help</h2>
+      <p>Send us your question or problem. We will read it.</p>
+      <form id="contactForm" novalidate>
+        <div>
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" name="fullName" required minlength="3">
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" required minlength="3">
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+        </div>
+        <p id="contactError" class="error" role="alert"></p>
+        <p id="contactSuccess" class="success" role="status"></p>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Internet Programming I - Group Project</p>
+  </footer>
+  <script src="js/validation.js"></script>
+</body>
+</html>
