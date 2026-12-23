@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details - Inventory Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Inventory Management System</h1>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="products.html">Products</a>
+      <a href="stock.html">Stock</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Product details</h2>
+      <p id="detailsMessage" class="error"></p>
+      <dl id="detailsList">
+        <dt>Name</dt>
+        <dd id="detName"></dd>
+        <dt>Category</dt>
+        <dd id="detCategory"></dd>
+        <dt>Quantity</dt>
+        <dd id="detQuantity"></dd>
+        <dt>Price (ETB)</dt>
+        <dd id="detPrice"></dd>
+        <dt>Stock value (ETB)</dt>
+        <dd id="detValue"></dd>
+        <dt>Status</dt>
+        <dd id="detStatus"></dd>
+      </dl>
+      <p><a href="products.html">Back to products</a></p>
+    </section>
+  </main>
+  <footer>
+    <p>Internet Programming I - Group Project</p>
+  </footer>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/product-details.js"></script>
+</body>
+</html>
